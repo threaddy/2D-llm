@@ -1,0 +1,7 @@
+Now make a new 2d token gpt flavour in a new folder. Change the new encoder-decoder CNN s layers with pre-trained CNN layers from hand written letter recognition. The idea is to produce 2d image tokens that resembles Latin letters but they actually do not correspond to any human letter, they just use the same image features like edges, corners, circles. Can you get some pretrained convolutional Autoencoder layers from an online model? Maybe hugging face has some.
+
+
+
+2. Let's replace the initial gpt with something more usable, maybe like Bert?  But then , what dataset can or should I use to train my new 2d token network? Is a mobile laptop with 12gb ram still usable for that?
+
+3. Now make a new 2d token gpt flavour in a new folder. Change the new encoder-decoder CNN s layers with pre-trained CNN layers from clip art auto encoder. The idea is to produce 2d image tokens that resembles clip arts but they actually do not correspond to any clip art drawing, they just use the same image features like edges, corners, circles. Can you get some pretrained convolutional Autoencoder layers from an online model? Maybe hugging face has some.
